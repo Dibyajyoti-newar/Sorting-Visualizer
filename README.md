@@ -2,7 +2,7 @@
 
 ## 🚀 Check Live
 
-[View Live Project](https://sorting-visualizer-wheat-xi.vercel.app/)
+[View Live Project](https://sorting-visualizer-wheat-xi.vercel.app/)  [LIVE ]
 
 ## 📸 Preview
 
