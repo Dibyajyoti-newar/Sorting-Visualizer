@@ -6,7 +6,7 @@
 
 ## 📸 Preview
 
-![Sorting Visualizer](./sorting-visualizer.png)<img width="1817" height="885" alt="image" src="https://github.com/user-attachments/assets/a22e873b-ff8b-4833-a1df-d0d508f32cc8" />
+![Sorting Visualizer]<img width="1817" height="885" alt="image" src="https://github.com/user-attachments/assets/a22e873b-ff8b-4833-a1df-d0d508f32cc8" />
 
 # Getting Started with Create React App
 
