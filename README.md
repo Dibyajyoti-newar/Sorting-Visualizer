@@ -6,7 +6,8 @@
 
 ## 📸 Preview
 
-![Sorting Visualizer](./sorting-visualizer.png)
+![Sorting Visualizer](./sorting-visualizer.png)<img width="1817" height="885" alt="image" src="https://github.com/user-attachments/assets/a22e873b-ff8b-4833-a1df-d0d508f32cc8" />
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
